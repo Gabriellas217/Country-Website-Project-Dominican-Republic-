@@ -1,3 +1,22 @@
 body {
-  background-color:rgb(140, 186, 246);
+  background-color:rgb(255, 241, 230);
 }
+
+.container{
+  display:flex;
+  padding: 2px;
+}
+
+.banner{
+  flex:1;
+  margin: 20px;
+  border: solid 1px black;
+}
+
+#banner img{
+  flex: 1;
+}
+
+
+}
+
