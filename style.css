@@ -1,5 +1,5 @@
 body {
-  background-color:rgb(255, 241, 230);
+  background-color:rgb(180, 203, 245);
 }
 
 .container{
@@ -17,6 +17,49 @@ body {
   flex: 1;
 }
 
-
+.container{
+  flex:1;
+  margin: 20px;
+  border: solid 1px rgb(182, 228, 255);
 }
 
+#container img{
+  flex: 1;
+}
+
+.container {
+  outline-style: dotted;
+  outline-color: #83b8ff;
+}
+.container {
+  font-style: italic;
+}
+.banner {
+  font-style: italic;
+}
+body {
+  background-color:#d3e5fd;
+  color: rgb(39, 39, 138);
+}
+
+img {
+  border-radius: 8px;
+}
+img {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+  width: 300px;
+  height: 250px;
+}
+img:hover {
+  opacity: 0.5;
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+}
+.container {
+  background-image: linear-gradient(to top, rgb(255, 255, 255), rgb(201, 216, 255));
+}
